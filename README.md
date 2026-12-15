@@ -1,3 +1,9 @@
+> **Note (Superseded by Scalar CCG 2.0):** This repository archives the initial vector-coupled formulation (CCG 1.0). Directional external-field anisotropy predicted by CCG 1.0 was ruled out by Gaia DR4 ultra-wide binary data ($\Delta_{\perp-\parallel} = -0.38\% \pm 3.18\%$, $0.12\sigma$), restricting the complexity field $\theta(x)$ to a purely Lorentz-invariant scalar sector (**CCG 2.0**) whose gravitational enhancement saturates at $\Gamma_{\mathrm{th}} = 4/3$ below $a_0(z) = cH(z)/(2\pi)$.
+>
+> **Current Active Releases (`v1.1.0`):**
+> - **Paper I — Gaia DR4 Ultra-Wide Binaries ($N = 12,194$, $+6.24\sigma$; $50\text{--}150\,\mathrm{pc}$: $+3.17\sigma$):** <https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg> | <https://doi.org/10.5281/zenodo.25059222>
+> - **Paper II — Cosmological Evolution & JWST High-z Galaxies ($\Gamma_{\mathrm{th}} = 4/3$):** <https://github.com/luhne-1/ccg-jwst-early-universe> | <https://doi.org/10.5281/zenodo.25129480>
+
 # Emergent Gravity & Spacetime Anisotropy from Computational Complexity Bounds ($\mathrm{P} \neq \mathrm{NP}$)
 
 [![License: MIT](https://shields.io)](https://opensource.org)
