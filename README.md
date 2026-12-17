@@ -4,8 +4,9 @@
 * **Paper I (Sub-Parsec / Gaia DR4):** [10.5281/zenodo.25240680](https://doi.org/10.5281/zenodo.25240680)
 * **Paper II (High-z / JWST):** [10.5281/zenodo.25129480](https://doi.org/10.5281/zenodo.25129480)
 * **Paper III (Unified Action & SPARC Halos):** [10.5281/zenodo.25293044](https://doi.org/10.5281/zenodo.25293044)
+* **Paper IV (Statistical Mechanics & Data Collapse):** [10.5281/zenodo.25332629](https://doi.org/10.5281/zenodo.25332629)
 
-Central portal for the **Bounded Scalar Computational Complexity Gravity (CCG 2.0)** research trilogy—an open-science theoretical and empirical framework exploring how a single relativistic disformal scalar-tensor action accounts for gravitational anomalies across sub-parsec, galactic, cluster, and cosmological scales without invoking non-baryonic dark matter particles.
+Central portal for the **Bounded Scalar Computational Complexity Gravity (CCG 2.0)** research tetralogy—an open-science theoretical and empirical framework exploring how a single relativistic disformal scalar-tensor action accounts for gravitational anomalies across sub-parsec, galactic, cluster, and cosmological scales without invoking non-baryonic dark matter particles.
 
 ---
 
