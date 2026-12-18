@@ -21,13 +21,14 @@ In **CCG 2.0**, the kinetic invariant of a dimensionless complexity scalar field
 
 ---
 
-## The CCG 2.0 Trilogy (Papers, Code & Official DOIs)
+## The CCG 2.0 Tetralogy (Papers, Code & Official DOIs)
 
 | Paper & Scale | Key Phenomenology & Empirical Results | Official Zenodo DOI | GitHub Repository |
 | :--- | :--- | :---: | :---: |
 | **Paper I**<br>*Sub-Parsec Scale* | **Gaia DR4 Ultra-Wide Binaries:**<br>Reproduces the $+12.90% \pm 2.07%$ ($+6.24\sigma$) orbital velocity boost below $a_0$ consistent with the $\Gamma_{\mathrm{th}} = 4/3$ saturation floor while ruling out vector anisotropies. | [10.5281/zenodo.25240680](https://doi.org/10.5281/zenodo.25240680) | [gaia-dr4-wide-binaries-ccg](https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg) |
 | **Paper II**<br>*High-$z$ Cosmology* | **JWST Early Galaxy Maturation:**<br>Demonstrates how bounded $\Gamma_{\mathrm{th}} = 4/3$ gravitational enhancement accelerates early structure collapse without violating BBN or CMB constraints. | [10.5281/zenodo.25129480](https://doi.org/10.5281/zenodo.25129480) | [ccg-jwst-early-universe](https://github.com/luhne-1/ccg-jwst-early-universe) |
 | **Paper III**<br>*Unified Action & Galactic Halos* | **SPARC 175 Galaxies & Bullet Cluster:**<br>Unifies spatial-gradient saturation and dust condensation. Evaluated across 3,389 SPARC points (with fixed $\Gamma_{\mathrm{th}}, a_0, \Upsilon_{\mathrm{disk}}, \Upsilon_{\mathrm{bul}}$ and 2 fitted halo params/galaxy): global velocity RMSE drops from $58.62 \to 11.05\text{ km/s}$ with RAR scatter $\sigma = 0.1002\text{ dex}$. | [10.5281/zenodo.25293044](https://doi.org/10.5281/zenodo.25293044) | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) |
+| **Paper IV**<br>*Statistical Mechanics & Universality* | **First-Principles Origin & Data Collapse:**<br>Derives $\mu_d(z)$ from a holographic grand partition function $\mathcal{Z}_d(z) = d + (d+1)z$ in $D=d+1$, preserves Tangherlini black hole entropy, and collapses Gaia DR4 and SPARC data onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$. | [10.5281/zenodo.25332629](https://doi.org/10.5281/zenodo.25332629) | [ccg-statistical-mechanics-universality](https://github.com/luhne-1/ccg-statistical-mechanics-universalit) |
 
 ---
 
@@ -37,6 +38,15 @@ In **CCG 2.0**, the kinetic invariant of a dimensionless complexity scalar field
 
 * **Left:** Rotation curve decomposition of **NGC 3198** comparing pure Newtonian baryons ($\Gamma=1$), the bounded gradient boost alone ($\Gamma \le 4/3$), and the unified model combining local enhancement with the cored $\theta$-condensate halo.
 * **Right:** Global **Radial Acceleration Relation (RAR)** across all **3,389 valid radial points** in the 175 SPARC galaxies (incorporating disk, gas, and 1,141 non-zero bulge measurements).
+
+---
+
+## Featured Universal Data Collapse (Paper IV: Theoretical & Empirical Master Curve)
+
+![Universal Data Collapse in CCG 2.0](https://raw.githubusercontent.com/luhne-1/ccg-statistical-mechanics-universality/main/paper4_universal_collapse.png)
+
+* **Left (a):** Theoretical dimensional data collapse across $d = 1, 2, 3, 10, 100$ onto the single universal master curve $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$.
+* **Right (b):** Empirical data collapse in our $d = 3$ physical universe, showing both sub-parsec **Gaia DR4 ultra-wide binaries** (red square) and halo-subtracted **SPARC 175 galaxies** (navy circles, $N=3,389$) aligning along the exact same curve.
 
 ---
 
