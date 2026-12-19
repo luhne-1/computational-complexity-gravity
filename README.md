@@ -5,8 +5,9 @@
 * **Paper II (High-z / JWST):** [10.5281/zenodo.25129480](https://doi.org/10.5281/zenodo.25129480)
 * **Paper III (Unified Action & SPARC Halos):** [10.5281/zenodo.25293044](https://doi.org/10.5281/zenodo.25293044)
 * **Paper IV (Statistical Mechanics & Data Collapse):** [10.5281/zenodo.25332629](https://doi.org/10.5281/zenodo.25332629)
-
-Central portal for the **Bounded Scalar Computational Complexity Gravity (CCG 2.0)** research tetralogy—an open-science theoretical and empirical framework exploring how a single relativistic disformal scalar-tensor action accounts for gravitational anomalies across sub-parsec, galactic, cluster, and cosmological scales without invoking non-baryonic dark matter particles.
+* **Paper V (CMB Boltzmann Verification):** [10.5281/zenodo.25412851](https://doi.org/10.5281/zenodo.25412851)
+  
+Central portal for the **Bounded Scalar Computational Complexity Gravity (CCG 2.0)** research pentalogy—an open-science theoretical and empirical framework exploring how a single relativistic disformal scalar-tensor action accounts for gravitational anomalies across sub-parsec, galactic, cluster, and cosmological scales without invoking non-baryonic dark matter particles.
 
 ---
 
@@ -21,7 +22,7 @@ In **CCG 2.0**, the kinetic invariant of a dimensionless complexity scalar field
 
 ---
 
-## The CCG 2.0 Tetralogy (Papers, Code & Official DOIs)
+## The CCG 2.0 pentalogy (Papers, Code & Official DOIs)
 
 | Paper & Scale | Key Phenomenology & Empirical Results | Official Zenodo DOI | GitHub Repository |
 | :--- | :--- | :---: | :---: |
@@ -29,7 +30,7 @@ In **CCG 2.0**, the kinetic invariant of a dimensionless complexity scalar field
 | **Paper II**<br>*High-$z$ Cosmology* | **JWST Early Galaxy Maturation:**<br>Demonstrates how bounded $\Gamma_{\mathrm{th}} = 4/3$ gravitational enhancement accelerates early structure collapse without violating BBN or CMB constraints. | [10.5281/zenodo.25129480](https://doi.org/10.5281/zenodo.25129480) | [ccg-jwst-early-universe](https://github.com/luhne-1/ccg-jwst-early-universe) |
 | **Paper III**<br>*Unified Action & Galactic Halos* | **SPARC 175 Galaxies & Bullet Cluster:**<br>Unifies spatial-gradient saturation and dust condensation. Evaluated across 3,389 SPARC points (with fixed $\Gamma_{\mathrm{th}}, a_0, \Upsilon_{\mathrm{disk}}, \Upsilon_{\mathrm{bul}}$ and 2 fitted halo params/galaxy): global velocity RMSE drops from $58.62 \to 11.05\text{ km/s}$ with RAR scatter $\sigma = 0.1002\text{ dex}$. | [10.5281/zenodo.25293044](https://doi.org/10.5281/zenodo.25293044) | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) |
 | **Paper IV**<br>*Statistical Mechanics & Universality* | **First-Principles Origin & Data Collapse:**<br>Derives $\mu_d(z)$ from a holographic grand partition function $\mathcal{Z}_d(z) = d + (d+1)z$ in $D=d+1$, preserves Tangherlini black hole entropy, and collapses Gaia DR4 and SPARC data onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$. | [10.5281/zenodo.25332629](https://doi.org/10.5281/zenodo.25332629) | [ccg-statistical-mechanics-universality](https://github.com/luhne-1/ccg-statistical-mechanics-universality) |
-
+| **Paper V**<br>*Full-Sky CMB & Cosmology* | **Relativistic Boltzmann Audit (CLASS):**<br>Implements the unified action with $\Omega_{\mathrm{cdm}}=0$ against *Planck* 2018 ($2\le\ell\le 2508$). Reproduces multi-peak $TT$/$EE$ spectra, lowers $S_8 \to 0.7632$ (zero-fit), shifts $H_0 \to 70.23\text{ km/s/Mpc}$ (5-param MLE), and bounds early phase transitions ($\Delta\chi^2 = +870.95$). | [10.5281/zenodo.25412851](https://doi.org/10.5281/zenodo.25412851) | [ccg2-cmb-boltzmann-paper5](https://github.com/luhne-1/ccg2-cmb-boltzmann-paper5) |
 ---
 
 ## Featured Empirical Verification (Paper III: SPARC 175 Galaxies)
@@ -43,10 +44,20 @@ In **CCG 2.0**, the kinetic invariant of a dimensionless complexity scalar field
 
 ## Featured Universal Data Collapse (Paper IV: Theoretical & Empirical Master Curve)
 
-![Universal Data Collapse in CCG 2.0](https://raw.githubusercontent.com/luhne-1/ccg-statistical-mechanics-universality/main/paper4_universal_collapse.png)
+![Full-Sky CMB Boltzmann Verification in CCG 2.0](https://raw.githubusercontent.com/luhne-1/ccg-statistical-mechanics-universality/main/paper4_universal_collapse.png)
 
 * **Left (a):** Theoretical dimensional data collapse across $d = 1, 2, 3, 10, 100$ onto the single universal master curve $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$.
 * **Right (b):** Empirical data collapse in our $d = 3$ physical universe, showing both sub-parsec **Gaia DR4 ultra-wide binaries** (red square) and halo-subtracted **SPARC 175 galaxies** (navy circles, $N=3,389$) aligning along the exact same curve.
+
+---
+
+## Featured CMB Boltzmann Verification (Paper V: Planck 2018 Audit)
+
+![Universal Data Collapse in CCG 2.0](https://raw.githubusercontent.com/luhne-1/ccg2-cmb-boltzmann-paper5/main/paper5_cmb_mle_comparison.png)
+
+- **Top Panels:** Lensed CMB temperature ($\mathcal{D}_\ell^{TT}$) and $E$-mode polarization ($\mathcal{D}_\ell^{EE}$) spectra with $\Omega_{\mathrm{cdm}} = 0$ contrasted against *Planck* 2018 binned data ($N=83$), illustrating high-$\ell$ peak alignment and an upward shift to $H_0 = 70.23\text{ km/s/Mpc}$.
+- **Bottom Panels:** Temperature residuals ($\Delta\mathcal{D}_\ell^{TT}$) exposing the low-$\ell$ ISW deficit ($\Delta\chi^2 = +870.95$) from the early quadratic phase transition ($w_\theta \to 1/3$), alongside the predicted linear matter power spectrum $P(k)$ at $z=0$.
+
 
 ---
 
