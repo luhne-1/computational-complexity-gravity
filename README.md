@@ -53,7 +53,7 @@ In **CCG 2.0**, the kinetic invariant of a dimensionless complexity scalar field
 
 ## Featured CMB Boltzmann Verification (Paper V: Planck 2018 Audit)
 
-![Universal Data Collapse in CCG 2.0](https://raw.githubusercontent.com/luhne-1/ccg2-cmb-boltzmann-paper5/main/paper5_cmb_mle_comparison_v1.1.0.png)
+![Full-Sky CMB Boltzmann Verification in CCG 2.0](https://raw.githubusercontent.com/luhne-1/ccg2-cmb-boltzmann-paper5/main/paper5_cmb_mle_comparison_v1.1.0.png)
 
 * **Top Panels:** Lensed CMB temperature ($\mathcal{D}_\ell^{TT}$) and $E$-mode polarization ($\mathcal{D}_\ell^{EE}$) spectra with $\Omega_{\mathrm{cdm}} = 0$ contrasted against *Planck* 2018 binned data ($N=83$), demonstrating full multi-peak acoustic alignment ($\chi^2 = 76.1, \Delta\chi^2 = +1.1$ vs. $\Lambda\mathrm{CDM}$).
 * **Bottom Panels:** Temperature residuals ($\Delta\mathcal{D}_\ell^{TT}$) confirming zero low-$\ell$ ISW deficit under exact covariant gauge initialization, alongside the predicted linear matter power spectrum $P(k)$ at $z=0$.
