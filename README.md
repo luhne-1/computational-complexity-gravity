@@ -74,3 +74,7 @@ python verify_paper3_sparc.py
 ## License
 
 All code and documentation across this project are released under the **MIT License**.
+
+## AI Assistance & Transparency Disclosure
+
+This research series, including the theoretical formulations, LaTeX manuscripts, and Python/C verification pipelines, was developed through an iterative human–AI collaborative workflow using Large Language Models (LLMs). The human author conceived the core conceptual direction, guided the multi-scale verification strategy, and executed the data analysis pipelines, while AI tools assisted in mathematical derivation, CLASS Boltzmann code implementation, and manuscript drafting. All data, scripts, and reproduction pipelines are openly provided here for independent verification and exploration by the community.
