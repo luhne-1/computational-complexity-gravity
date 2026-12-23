@@ -4,7 +4,7 @@
 * **Paper I (Sub-Parsec / Gaia DR4, v1.1.0):** [10.5281/zenodo.25240680](https://doi.org/10.5281/zenodo.25240680)
 * **Paper II (High-z / JWST, v1.1.0):** [10.5281/zenodo.25129480](https://doi.org/10.5281/zenodo.25129480)
 * **Paper III (Unified Action & SPARC Halos, v1.2.0):** [10.5281/zenodo.25446297](https://doi.org/10.5281/zenodo.25446297)
-* **Paper IV (Statistical Mechanics & Data Collapse, v1.3.0):** [10.5281/zenodo.25523350](https://doi.org/10.5281/zenodo.25332628)
+* **Paper IV (Statistical Mechanics & Data Collapse, v1.3.0):** [10.5281/zenodo.25332628](https://doi.org/10.5281/zenodo.25332628)
 * **Paper V (CMB Boltzmann Verification, v1.1.0):** [10.5281/zenodo.25436594](https://doi.org/10.5281/zenodo.25436594)
   
 Central portal for the **Bounded Scalar Computational Complexity Gravity (CCG 2.0)** research pentalogy—an open-science theoretical and empirical framework exploring how a single relativistic disformal scalar-tensor action accounts for gravitational anomalies across sub-parsec, galactic, cluster, and cosmological scales without invoking non-baryonic dark matter particles.
